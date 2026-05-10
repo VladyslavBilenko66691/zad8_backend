@@ -1,0 +1,111 @@
+```html id="o3z8ke"
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Vladyslav Bilenko</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="cv-container">
+
+    <aside>
+
+        <img src="photo.jpg" alt="Zdjęcie profilowe">
+
+        <h1 id="name"></h1>
+
+        <p id="location"></p>
+
+        <p id="phone"></p>
+
+        <p id="email"></p>
+
+        <div class="section-title">Umiejętności</div>
+        <ul id="skills"></ul>
+
+        <div class="section-title">Języki</div>
+        <ul id="languages"></ul>
+
+        <div class="section-title">Kontakt zewnętrzny</div>
+        <ul id="links"></ul>
+
+    </aside>
+
+    <main>
+
+        <section>
+            <h2>O mnie</h2>
+            <p id="about"></p>
+        </section>
+
+        <section>
+            <h2>Doświadczenie</h2>
+            <div id="experience"></div>
+        </section>
+
+        <section>
+            <h2>Wykształcenie</h2>
+            <div id="education"></div>
+        </section>
+
+        <section>
+            <h2>Projekty</h2>
+            <ul id="projects"></ul>
+        </section>
+        <section class="contact-form-section">
+
+            <h2>Formularz kontaktowy</h2>
+
+            <form
+                action="https://formspree.io/f/xeennjzw"
+                method="POST"
+                id="contactForm"
+            >
+
+                <input
+                    type="text"
+                    name="name"
+                    id="userName"
+                    placeholder="Imię"
+                    required
+                >
+
+                <input
+                    type="email"
+                    name="email"
+                    id="userEmail"
+                    placeholder="Email"
+                    required
+                >
+
+                <textarea
+                    name="message"
+                    id="message"
+                    placeholder="Wiadomość"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Wyślij
+                </button>
+
+            </form>
+
+            <p id="statusMessage"></p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```

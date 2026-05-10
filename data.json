@@ -1,0 +1,69 @@
+{
+  "name": "Vladyslav Bilenko",
+  "location": "Warszawa",
+  "phone": "+48 572 095 127",
+  "email": "bilenkovlad222@gmail.com",
+
+  "links": [
+    {
+      "text": "GitHub",
+      "href": "https://github.com/VladyslavBilenko66691"
+    }
+  ],
+
+  "skills": [
+    "HTML",
+    "CSS",
+    "Python",
+    "MS Office",
+    "JavaScript"
+  ],
+
+  "languages": [
+    "Angielski – B2",
+    "Polski – B2",
+    "Rosyjski – ojczysty",
+    "Ukraiński – ojczysty"
+  ],
+
+  "about": "Student informatyki z doświadczeniem w tworzeniu stron internetowych oraz podstaw programowania w Pythonie. Zmotywowany do rozwoju w obszarze web developmentu i technologii IT. Szybko uczę się nowych technologii i dobrze pracuję w zespole.",
+
+  "experience": [
+    {
+      "title": "Junior Web Developer (praktyki)",
+      "company": "IT Solutions Sp. z o.o., Warszawa",
+      "years": "2023 – 2024",
+
+      "duties": [
+        "Tworzenie i edycja stron internetowych w HTML i CSS",
+        "Optymalizacja responsywności stron",
+        "Współpraca z zespołem programistów",
+        "Testowanie i poprawa błędów"
+      ]
+    },
+
+    {
+      "title": "Specjalista ds. wsparcia IT",
+      "company": "TechSupport Polska, Warszawa",
+      "years": "2022 – 2023",
+
+      "duties": [
+        "Wsparcie techniczne użytkowników",
+        "Konfiguracja sprzętu komputerowego",
+        "Instalacja oprogramowania",
+        "Rozwiązywanie problemów systemowych"
+      ]
+    }
+  ],
+
+  "education": {
+    "school": "Akademia Finansów i Biznesu Vistula",
+    "field": "Informatyka",
+    "years": "2022 – obecnie (3 rok studiów)"
+  },
+
+  "projects": [
+    "Strona portfolio w HTML/CSS – projekt osobisty",
+    "Prosty blog w Python + Flask – projekt studencki"
+  ]
+}
